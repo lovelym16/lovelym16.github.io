@@ -27,7 +27,7 @@ export default function Hero() {
         </p>
         <div className="cta">
           <a href="#positions" className="btn btn-purple">VIEW POSITIONS <ArrowRight size={16} /></a>
-          <a href={profile.cv} download className="btn btn-link"><Download size={16} /> DOWNLOAD CV</a>
+          {/* <a href={profile.cv} download className="btn btn-link"><Download size={16} /> DOWNLOAD CV</a> */}
         </div>
       </div>
 

@@ -14,7 +14,7 @@ export default function Contact() {
           <span><MapPin size={18} /> Present: {profile.presentAddress}</span>
           <span><MapPin size={18} /> From: {profile.originDetail}</span>
         </div>
-        <a href={profile.cv} download className="btn btn-light"><Download size={16} /> DOWNLOAD CV (PDF)</a>
+        {/* <a href={profile.cv} download className="btn btn-light"><Download size={16} /> DOWNLOAD CV (PDF)</a> */}
       </div>
       <footer>© {new Date().getFullYear()} {profile.name}. All rights reserved.</footer>
     </section>
