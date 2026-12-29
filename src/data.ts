@@ -12,8 +12,8 @@ export const profile = {
   location: 'Brgy. Baguio, Tayabas City',
   origin: 'Quezon Province',
   originDetail: 'Brgy. Baguio, Tayabas City, Quezon',
-  presentCity: 'Zamboanga City',
-  presentAddress: 'Zambowood, Zamboanga City',
+  presentCity: 'Tayabas City',
+  presentAddress: 'Tayabas City',
   cv: './Lovely_Merciales_CV.pdf',
   rotating: ['HR Management', 'Administrative Support', 'Front Office', 'Event Coordination', 'Graphic Design'],
   about: [
