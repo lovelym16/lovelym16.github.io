@@ -37,7 +37,7 @@ export default function Hero() {
         <img src={photo} alt="Lovely Merciales" />
         <Sparkles className="spark s1" size={22} />
         <Sparkles className="spark s2" size={14} />
-        <div className="based"><MapPin size={14} /> From <b>Quezon</b> · Now in <b>Zamboanga City</b></div>
+        <div className="based"><MapPin size={14} /> From <b>Quezon</b> · Now in <b>Tayabas City</b></div>
       </div>
 
       <div className="stats">
